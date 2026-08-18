@@ -23,6 +23,7 @@ number of major vessels (0-3) colored by flo
 thal: 0 = normal; 1 = fixed defect; 2 = reversable defecturosopy
 
 ## Github Repository Link 
+https://github.com/VaradarajKR/Heart_ML_Project/tree/main/model
 
 
 ## Comparison
@@ -35,7 +36,7 @@ thal: 0 = normal; 1 = fixed defect; 2 = reversable defecturosopy
 
      
    
-## Observations
+## Observationbservations
 ML Model Name 		  Observation about model performance 
 Logistic Regression   Performs well, but not the strongest compared to tree‑based ensembles.
 Decision Tree         Extremely high performance, but single trees can sometimes overfit — so this may be dataset‑specific.
@@ -43,7 +44,7 @@ kNN  				  Struggles on this dataset, likely due to sensitivity to scaling and n
 Naive Bayes  		  Performs consistently well, but not as strong as tree‑based methods.
 Random Forest 		  Outstanding performance, clearly the best model here. Ensemble averaging eliminates overfitting and captures complex patterns
 
-Overall Winner for your dataset? 
+## Overall Winner for your dataset? 
 Random Forest is the clear winner for this dataset — it achieved perfect scores across all metrics, showing robustness and generalization.
 
 Decision Tree also performed extremely well, but Random Forest’s ensemble approach makes it more reliable and less prone to overfitting.
